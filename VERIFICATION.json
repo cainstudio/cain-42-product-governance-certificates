@@ -1,0 +1,14 @@
+{
+ "command": "python3 -m cain_products selftest governance-certificates",
+ "result": "5 checks pass",
+ "checks": [
+  "issues_when_all_pass",
+  "verifies_with_pinned_key",
+  "altered_cert_fails",
+  "refuses_failed_check",
+  "refuses_missing_evidence"
+ ],
+ "example_command": "python3 -m cain_products run governance-certificates --input example/input.json",
+ "example_result": "see output.json",
+ "evidence_class": "MEASURED_LOCAL_SOURCE_WITHHELD"
+}
